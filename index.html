@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missão IA: Desvendando o Cérebro da Máquina</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Missão IA: Desvendando o Cérebro da Máquina</h1>
+        <p>Olá, recrutas! Nossa missão é desvendar o segredo por trás da inteligência artificial. Para isso, precisamos entender como as máquinas 'pensam' em pequenos pedaços de código. Esses pedaços são chamados de **funções**.</p>
+        <button id="iniciarMissao">Iniciar Missão</button>
+    </header>
+
+    <main id="conteudo" style="display: none;">
+        <section id="teoria">
+            <h2>O que são Funções?</h2>
+            <p>Imagine uma função como uma receita ou um robô. Ela recebe algo (entrada), faz um trabalho (processamento) e devolve um resultado (saída).</p>
+            <div class="exemplo-codigo">
+                <h3>Exemplo: Função para Somar</h3>
+                <pre><code>
+function somar(numero1, numero2) {
+  return numero1 + numero2;
+}
+                </code></pre>
+                <p>Aqui, `numero1` e `numero2` são as **entradas**, a soma (`+`) é o **processamento**, e o resultado é a **saída**.</p>
+            </div>
+            <button id="irParaQuiz">Continuar para o Quiz</button>
+        </section>
+
+        <section id="quiz" style="display: none;">
+            <h2>Quiz do Cérebro Artificial</h2>
+            <p>Para avançar, responda às perguntas sobre como a IA utiliza funções para aprender e tomar decisões.</p>
+
+            <div class="pergunta-container" id="pergunta1">
+                <h3>Pergunta 1</h3>
+                <p>Em um sistema de reconhecimento de imagens, qual seria a 'entrada' para uma função que identifica se há um gato na foto?</p>
+                <div class="opcoes">
+                    <button data-resposta="errado">A) O nome do gato.</button>
+                    <button data-resposta="certo">B) A foto inteira.</button>
+                    <button data-resposta="errado">C) O som de um miado.</button>
+                </div>
+            </div>
+
+            <div class="pergunta-container" id="pergunta2" style="display: none;">
+                <h3>Pergunta 2</h3>
+                <p>Se uma IA de assistente virtual recebe o comando 'Que horas são?', qual é o 'retorno' da função que processa essa pergunta?</p>
+                <div class="opcoes">
+                    <button data-resposta="errado">A) O clima atual.</button>
+                    <button data-resposta="certo">B) A hora exata.</button>
+                    <button data-resposta="errado">C) Uma piada.</button>
+                </div>
+            </div>
+
+            <div class="pergunta-container" id="pergunta3" style="display: none;">
+                <h3>Pergunta 3</h3>
+                <p>Em um jogo de xadrez, a IA precisa escolher o melhor movimento. Qual é o 'processamento' da função que decide a jogada?</p>
+                <div class="opcoes">
+                    <button data-resposta="certo">A) Analisar o tabuleiro e calcular a melhor jogada.</button>
+                    <button data-resposta="errado">B) Mover a peça.</button>
+                    <button data-resposta="errado">C) Fazer um som de 'xeque-mate'.</button>
+                </div>
+            </div>
+
+            <div id="feedback" style="display: none;">
+                <p id="mensagemFeedback"></p>
+                <button id="proximaPergunta" style="display: none;">Próxima Pergunta</button>
+                <button id="finalizarQuiz" style="display: none;">Finalizar Quiz</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
